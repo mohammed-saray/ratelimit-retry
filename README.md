@@ -2,7 +2,7 @@
 
 **Retry Anthropic, OpenAI and Gemini API calls the way each provider *tells* you to: `retry-after`, rate-limit headers, Gemini `RetryInfo`. It never retries errors that won't fix themselves, like billing or daily quotas.**
 
-[![CI](https://github.com/mohammed2345353/ratelimit-retry/actions/workflows/ci.yml/badge.svg)](https://github.com/mohammed2345353/ratelimit-retry/actions/workflows/ci.yml)
+[![CI](https://github.com/mohammed-saray/ratelimit-retry/actions/workflows/ci.yml/badge.svg)](https://github.com/mohammed-saray/ratelimit-retry/actions/workflows/ci.yml)
 ![Node](https://img.shields.io/badge/node-%3E%3D18-green)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![Types](https://img.shields.io/badge/types-included-blue)
@@ -31,7 +31,7 @@ Blind exponential backoff is wrong in both directions for LLM APIs:
 ## Install
 
 ```bash
-npm install github:mohammed2345353/ratelimit-retry
+npm install github:mohammed-saray/ratelimit-retry
 ```
 
 Node 18+, ESM, zero dependencies, TypeScript types included.
@@ -141,16 +141,16 @@ Small, dependency-free tools for people fighting AI usage limits:
 
 | Tool | What it does |
 |---|---|
-| [burnrate](https://github.com/mohammed2345353/burnrate) | Forecast Claude Code / Codex limits from local logs |
-| [context-diet](https://github.com/mohammed2345353/context-diet) | Find the CLAUDE.md / AGENTS.md / GEMINI.md bloat you pay for on every message |
-| [ai-handoff](https://github.com/mohammed2345353/ai-handoff) | Hit a limit? Move the task to another AI with a handoff file |
-| [ai-error-decoder](https://github.com/mohammed2345353/ai-error-decoder) | Explain 429 / 529 / quota errors from Anthropic, OpenAI and Gemini |
+| [burnrate](https://github.com/mohammed-saray/burnrate) | Forecast Claude Code / Codex limits from local logs |
+| [context-diet](https://github.com/mohammed-saray/context-diet) | Find the CLAUDE.md / AGENTS.md / GEMINI.md bloat you pay for on every message |
+| [ai-handoff](https://github.com/mohammed-saray/ai-handoff) | Hit a limit? Move the task to another AI with a handoff file |
+| [ai-error-decoder](https://github.com/mohammed-saray/ai-error-decoder) | Explain 429 / 529 / quota errors from Anthropic, OpenAI and Gemini |
 | **ratelimit-retry** | Retry that respects provider rate-limit headers (JS) |
-| [chat-export-md](https://github.com/mohammed2345353/chat-export-md) | ChatGPT / Claude / Gemini exports → Markdown |
-| [mcp-token-audit](https://github.com/mohammed2345353/mcp-token-audit) | Measure how many tokens each MCP server's tools cost |
-| [logslim](https://github.com/mohammed2345353/logslim) | Shrink logs and stack traces before pasting them into a chat |
-| [chunkwise](https://github.com/mohammed2345353/chunkwise) | Split big files into token-budgeted chunks with continuation prompts |
-| [ai-reset-clock](https://github.com/mohammed2345353/ai-reset-clock) | When does my quota reset? A countdown in your timezone |
+| [chat-export-md](https://github.com/mohammed-saray/chat-export-md) | ChatGPT / Claude / Gemini exports → Markdown |
+| [mcp-token-audit](https://github.com/mohammed-saray/mcp-token-audit) | Measure how many tokens each MCP server's tools cost |
+| [logslim](https://github.com/mohammed-saray/logslim) | Shrink logs and stack traces before pasting them into a chat |
+| [chunkwise](https://github.com/mohammed-saray/chunkwise) | Split big files into token-budgeted chunks with continuation prompts |
+| [ai-reset-clock](https://github.com/mohammed-saray/ai-reset-clock) | When does my quota reset? A countdown in your timezone |
 
 ## Contributing
 

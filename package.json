@@ -11,7 +11,7 @@
   "engines": { "node": ">=18" },
   "scripts": { "test": "node --test" },
   "keywords": ["anthropic", "openai", "gemini", "claude", "rate-limit", "retry", "429", "backoff", "retry-after", "llm"],
-  "repository": { "type": "git", "url": "git+https://github.com/mohammed2345353/ratelimit-retry.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/mohammed-saray/ratelimit-retry.git" },
   "author": "Mohammed Al-Saray",
   "license": "MIT"
 }
