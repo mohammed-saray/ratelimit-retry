@@ -7,6 +7,7 @@
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![Types](https://img.shields.io/badge/types-included-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+n> **Just got an error and want it explained?** [ai-error-decoder](https://github.com/mohammed-saray/ai-error-decoder) tells you what happened and how to fix it.
 
 ```js
 import { retryFetch } from "ratelimit-retry";
